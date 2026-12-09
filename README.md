@@ -1,28 +1,19 @@
 # Awesome-Cloud-Cost-Management-Finops
 
-## Top Cloud Cost Management (FinOps) Tools Ecosystem
-
-
-
-
+## Top Cloud Cost Management (FinOps) Tools, Kubernetes Cost Intelligence & Cloud Optimization Ecosystem
 
 <div align="center">
 
+<img src="assets/banner.svg" alt="Awesome Cloud Cost Management & FinOps Banner" width="100%" />
 
+<br/><br/>
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Cost-Management-Finops?style=flat-square)](https://github.com/ishandutta2007/Awesome-Cloud-Cost-Management-Finops/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Cost-Management-Finops?style=flat-square)](https://github.com/ishandutta2007/Awesome-Cloud-Cost-Management-Finops/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -116,7 +107,7 @@ This repository tracks the modern FinOps and cloud cost optimization stack acros
 
 
 
-> The global Cloud FinOps and Cloud Cost Management market is valued at approximately **$14.8 billion–$16.5 billion** in 2026 and is projected to exceed **$32 billion by 2033** (**11.8%+ CAGR**), accelerated by multi-cloud AI/GPU spend, Kubernetes containerization, and SaaS/Data warehouse FinOps. Enterprise leaders (**IBM Apptio Cloudability & Kubecost**, **Datadog CCM**, **Flexera / Spot**, **Harness CCM**) anchor large-scale FinOps practices, agile SaaS innovators (**Vantage**, **CloudZero**, **Finout**, **Ternary**, **Economize**) lead unit economics and modern multi-cloud visibility, and CNCF open-source standards (**OpenCost**, **Infracost**, **Cloud Custodian**, **Komiser**) power vendor-neutral FinOps engineering.
+> The global Cloud FinOps and Cloud Cost Management market is valued at approximately **$14.8 billion–$16.5 billion** in 2026 and is projected to exceed **$32 billion by 2033** (**11.8%+ CAGR**), accelerated by multi-cloud AI/GPU spend, Kubernetes containerization, and SaaS/Data warehouse FinOps. The sector is **moderately fragmented** rather than winner-take-all: enterprise FinOps suites (**IBM Apptio Cloudability & Kubecost**, **Datadog CCM**, **Flexera / Spot**, **Harness CCM**) coexist with agile unit-economics SaaS innovators (**Vantage**, **CloudZero**, **Finout**, **Ternary**) and CNCF open-source standards (**OpenCost**, **Infracost**, **Cloud Custodian**, **Komiser**).
 
 
 
@@ -153,3 +144,55 @@ Below is a detailed comparison of commercial Cloud Cost Management (FinOps) and 
 | **[Finout](https://finout.io)** | **~$200M+ Est. Valuation** ($45M+ raised, Series B) | 🧩 Enterprise **MegaBill** FinOps platform unifying cloud, Kubernetes, Snowflake, Databricks, and AI tokens with virtual tagging & unit economics. | AWS, Azure, GCP, OCI, Kubernetes, Snowflake, Databricks, OpenAI, Datadog | **Starts ~$1,000/month** (Business plan billed annually, up to ~$500K/yr spend; unlimited seats) | **No permanent free tier**; **14-day free trial** with full MegaBill & Virtual Tagging access |
 
 | **[Ternary](https://ternary.app)** | **~$100M+ Est. Valuation** ($25M+ raised, Series A) | 🌐 Multi-cloud FinOps platform built natively on the **FOCUS™** open standard for enterprises and Managed Service Providers (MSPs). | GCP, AWS, Azure, OCI, Kubernetes, Snowflake, Datadog, custom FOCUS ingestion | **Starts ~$25,000/year** (Up to $1M/yr managed cloud spend; ~$67.5K/yr up to $3M spend) | **No permanent free tier**; personalized FinOps demo and trial workspace upon request |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+Below are the leading open-source Cloud Cost Management, Kubernetes FinOps, Shift-Left IaC, and Cloud Governance repositories, **sorted by GitHub star count (descending)**:
+
+| Repository | Stars | Primary Focus | Key Capabilities |
+|:---|:---|:---|:---|
+| **[infracost/infracost](https://github.com/infracost/infracost)** | [![GitHub Stars](https://img.shields.io/github/stars/infracost/infracost?style=social&color=white)](https://github.com/infracost/infracost/stargazers) | 🏗️ Shift-Left IaC Cost Estimation | Calculates cloud cost estimates for Terraform & OpenTofu directly in pull requests before infrastructure is provisioned. |
+| **[kedacore/keda](https://github.com/kedacore/keda)** | [![GitHub Stars](https://img.shields.io/github/stars/kedacore/keda?style=social&color=white)](https://github.com/kedacore/keda/stargazers) | ⚡ Kubernetes Event-Driven Autoscaling | CNCF graduated project enabling scale-to-zero and event-driven pod autoscaling to eliminate idle K8s compute waste. |
+| **[turbot/steampipe](https://github.com/turbot/steampipe)** | [![GitHub Stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers) | 🔍 SQL-Based Cloud Asset & Cost Querying | Queries AWS, Azure, GCP, Kubernetes, and SaaS APIs using live SQL to detect unattached volumes, idle instances, and misconfigurations. |
+| **[opencost/opencost](https://github.com/opencost/opencost)** | [![GitHub Stars](https://img.shields.io/github/stars/opencost/opencost?style=social&color=white)](https://github.com/opencost/opencost/stargazers) | ☸️ CNCF Kubernetes Cost Monitoring | Vendor-neutral open-source cost allocation engine for Kubernetes clusters, namespaces, pods, and multi-cloud billing. |
+| **[cloud-custodian/cloud-custodian](https://github.com/cloud-custodian/cloud-custodian)** | [![GitHub Stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers) | 🛡️ Automated Cloud Governance & Waste Policy | CNCF rules engine for automated off-hours resource scheduling, tag enforcement, and orphaned asset cleanup across AWS, Azure, and GCP. |
+| **[robusta-dev/krr](https://github.com/robusta-dev/krr)** | [![GitHub Stars](https://img.shields.io/github/stars/robusta-dev/krr?style=social&color=white)](https://github.com/robusta-dev/krr/stargazers) | 🎯 Kubernetes Resource Recommender | CLI tool using Prometheus metrics to recommend optimal CPU and memory requests/limits for Kubernetes workloads. |
+| **[tailwarden/komiser](https://github.com/tailwarden/komiser)** | [![GitHub Stars](https://img.shields.io/github/stars/tailwarden/komiser?style=social&color=white)](https://github.com/tailwarden/komiser/stargazers) | 🌐 Multi-Cloud Resource & Cost Inspector | Cloud-agnostic inventory and cost dashboard helping teams uncover hidden cloud spend and zombie resources. |
+| **[FairwindsOps/goldilocks](https://github.com/FairwindsOps/goldilocks)** | [![GitHub Stars](https://img.shields.io/github/stars/FairwindsOps/goldilocks?style=social&color=white)](https://github.com/FairwindsOps/goldilocks/stargazers) | ⚖️ Kubernetes Right-Sizing Utility | Uses Vertical Pod Autoscaler (VPA) recommendations to help teams right-size Kubernetes CPU/memory requests. |
+| **[cloud-carbon-footprint/cloud-carbon-footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint)** | [![GitHub Stars](https://img.shields.io/github/stars/cloud-carbon-footprint/cloud-carbon-footprint?style=social&color=white)](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint/stargazers) | 🌱 GreenOps & Cloud Carbon Estimation | Estimates energy usage and carbon emissions alongside cloud cost across AWS, GCP, and Azure. |
+| **[FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec)** | [![GitHub Stars](https://img.shields.io/github/stars/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec?style=social&color=white)](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/stargazers) | 📊 Open Billing Data Standard | Official FinOps Foundation specification for normalizing multi-cloud and SaaS billing datasets into a unified schema. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Cost-Management-Finops&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Cost-Management-Finops&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this FinOps directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🐛 **Opening an issue** if you spot outdated pricing, valuation, or missing tools
+- 💬 **Joining our [Discord community](https://discord.gg/jc4xtF58Ve)** to discuss Cloud Cost Management & FinOps
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please check [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request. When adding a new SaaS or open-source FinOps tool, please include:
+- Accurate pricing & free tier/trial limits (for SaaS platforms)
+- Company size/valuation or GitHub repository link (for open-source projects)
+- Clear description of supported clouds, Kubernetes, or data platforms
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and GitHub star counts are compiled from public sources and vendor documentation for informational purposes and may change over time. Always verify directly with the respective vendor or repository.
