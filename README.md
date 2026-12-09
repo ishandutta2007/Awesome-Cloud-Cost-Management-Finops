@@ -177,10 +177,11 @@ Below are the leading open-source Cloud Cost Management, Kubernetes FinOps, Shif
 
 ## 💖 Support
 
-If you find this FinOps directory helpful, please consider:
-- ⭐ **Starring** this repository to help others discover it
-- 🐛 **Opening an issue** if you spot outdated pricing, valuation, or missing tools
-- 💬 **Joining our [Discord community](https://discord.gg/jc4xtF58Ve)** to discuss Cloud Cost Management & FinOps
+Thank you for exploring **Awesome Cloud Cost Management & FinOps**! 🙏 If you find this directory helpful, please consider supporting the project:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and **Share** it with your FinOps, DevOps, and Cloud Engineering teams
+- ☕ **Buy me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+- 💬 **Join our [Discord community](https://discord.gg/jc4xtF58Ve)** to discuss Cloud Cost Management & FinOps
 
 ---
 
